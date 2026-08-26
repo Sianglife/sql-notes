@@ -1,3 +1,3 @@
 # sql-notes
 
-[SELECT FROM](./README)
+[SELECT FROM](./SELECT_FROM.md)
